@@ -1,0 +1,13 @@
+{
+  "project": "test_planetdefense",
+  "kind": "web",
+  "mode": "release",
+  "buildId": "20261218-105236",
+  "builtAt": "2026-12-18T01:52:38.447Z",
+  "host": "June-Youngs-MacBook-Pro",
+  "toolVersion": "1.10.0",
+  "godotVersion": "4.7.2",
+  "sourceFingerprint": "094fdc4d9e98",
+  "sourceFiles": 252,
+  "changedSinceLastBuild": 0
+}

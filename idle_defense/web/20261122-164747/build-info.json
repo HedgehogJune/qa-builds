@@ -1,0 +1,13 @@
+{
+  "project": "idle_defense",
+  "kind": "web",
+  "mode": "release",
+  "buildId": "20261122-164747",
+  "builtAt": "2026-11-22T07:47:50.093Z",
+  "host": "June-Youngs-MacBook-Pro",
+  "toolVersion": "0.1.0",
+  "godotVersion": "4.7.2",
+  "sourceFingerprint": "09fc03c808fa",
+  "sourceFiles": 227,
+  "changedSinceLastBuild": null
+}

@@ -1,0 +1,13 @@
+{
+  "project": "ui_test",
+  "kind": "web",
+  "mode": "release",
+  "buildId": "20261122-165139",
+  "builtAt": "2026-11-22T07:51:42.552Z",
+  "host": "June-Youngs-MacBook-Pro",
+  "toolVersion": "0.1.0",
+  "godotVersion": "4.7.2",
+  "sourceFingerprint": "8eb288a305f6",
+  "sourceFiles": 173,
+  "changedSinceLastBuild": null
+}
